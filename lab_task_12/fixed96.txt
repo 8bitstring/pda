@@ -1,0 +1,30 @@
+RESULT p=1 scale=1 rows=400 serial_steps=96000000 rep=1 total_ms=357.994 serial_ms=122.952 parallel_ms=235.041 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=1 scale=1 rows=400 serial_steps=96000000 rep=2 total_ms=357.284 serial_ms=122.990 parallel_ms=234.294 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=1 scale=1 rows=400 serial_steps=96000000 rep=3 total_ms=365.892 serial_ms=123.394 parallel_ms=242.498 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=1 scale=1 rows=400 serial_steps=96000000 rep=4 total_ms=359.964 serial_ms=124.365 parallel_ms=235.600 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=1 scale=1 rows=400 serial_steps=96000000 rep=5 total_ms=353.444 serial_ms=121.620 parallel_ms=231.824 checksum=7664288007646355233 correct=YES serial_state=2121303202
+BEST p=1 scale=1 rows=400 serial_steps=96000000 total_ms=353.444 serial_ms=121.620 parallel_ms=231.824 checksum=7664288007646355233 correct=YES
+RESULT p=2 scale=1 rows=400 serial_steps=96000000 rep=1 total_ms=243.245 serial_ms=122.628 parallel_ms=120.617 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=2 scale=1 rows=400 serial_steps=96000000 rep=2 total_ms=241.038 serial_ms=122.300 parallel_ms=118.738 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=2 scale=1 rows=400 serial_steps=96000000 rep=3 total_ms=243.076 serial_ms=123.883 parallel_ms=119.193 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=2 scale=1 rows=400 serial_steps=96000000 rep=4 total_ms=250.409 serial_ms=128.409 parallel_ms=122.000 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=2 scale=1 rows=400 serial_steps=96000000 rep=5 total_ms=246.014 serial_ms=124.112 parallel_ms=121.902 checksum=7664288007646355233 correct=YES serial_state=2121303202
+BEST p=2 scale=1 rows=400 serial_steps=96000000 total_ms=241.038 serial_ms=122.300 parallel_ms=118.738 checksum=7664288007646355233 correct=YES
+RESULT p=4 scale=1 rows=400 serial_steps=96000000 rep=1 total_ms=255.323 serial_ms=166.955 parallel_ms=88.368 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=4 scale=1 rows=400 serial_steps=96000000 rep=2 total_ms=266.847 serial_ms=173.215 parallel_ms=93.632 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=4 scale=1 rows=400 serial_steps=96000000 rep=3 total_ms=239.485 serial_ms=163.851 parallel_ms=75.634 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=4 scale=1 rows=400 serial_steps=96000000 rep=4 total_ms=205.129 serial_ms=135.613 parallel_ms=69.516 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=4 scale=1 rows=400 serial_steps=96000000 rep=5 total_ms=190.046 serial_ms=127.809 parallel_ms=62.237 checksum=7664288007646355233 correct=YES serial_state=2121303202
+BEST p=4 scale=1 rows=400 serial_steps=96000000 total_ms=190.046 serial_ms=127.809 parallel_ms=62.237 checksum=7664288007646355233 correct=YES
+RESULT p=8 scale=1 rows=400 serial_steps=96000000 rep=1 total_ms=190.719 serial_ms=147.231 parallel_ms=43.488 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=8 scale=1 rows=400 serial_steps=96000000 rep=2 total_ms=168.881 serial_ms=132.628 parallel_ms=36.252 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=8 scale=1 rows=400 serial_steps=96000000 rep=3 total_ms=165.787 serial_ms=125.416 parallel_ms=40.371 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=8 scale=1 rows=400 serial_steps=96000000 rep=4 total_ms=167.575 serial_ms=124.727 parallel_ms=42.848 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=8 scale=1 rows=400 serial_steps=96000000 rep=5 total_ms=179.626 serial_ms=123.447 parallel_ms=56.179 checksum=7664288007646355233 correct=YES serial_state=2121303202
+BEST p=8 scale=1 rows=400 serial_steps=96000000 total_ms=165.787 serial_ms=125.416 parallel_ms=40.371 checksum=7664288007646355233 correct=YES
+RESULT p=16 scale=1 rows=400 serial_steps=96000000 rep=1 total_ms=147.548 serial_ms=123.746 parallel_ms=23.802 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=16 scale=1 rows=400 serial_steps=96000000 rep=2 total_ms=151.784 serial_ms=124.556 parallel_ms=27.227 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=16 scale=1 rows=400 serial_steps=96000000 rep=3 total_ms=154.193 serial_ms=122.843 parallel_ms=31.351 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=16 scale=1 rows=400 serial_steps=96000000 rep=4 total_ms=149.438 serial_ms=121.101 parallel_ms=28.337 checksum=7664288007646355233 correct=YES serial_state=2121303202
+RESULT p=16 scale=1 rows=400 serial_steps=96000000 rep=5 total_ms=153.532 serial_ms=121.999 parallel_ms=31.534 checksum=7664288007646355233 correct=YES serial_state=2121303202
+BEST p=16 scale=1 rows=400 serial_steps=96000000 total_ms=147.548 serial_ms=123.746 parallel_ms=23.802 checksum=7664288007646355233 correct=YES

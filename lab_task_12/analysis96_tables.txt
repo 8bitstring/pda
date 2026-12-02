@@ -1,0 +1,34 @@
+
+=== Strong scaling: fixed96.txt ===
+Reference time T(1) = 353.444 ms
+
+Speedup and efficiency
+----------------------------------------------------------------------------
+  p    T(p) (ms)      S(p)      E(p)   Karp-Flatt e(p)
+----------------------------------------------------------------------------
+  1      353.444     1.000     1.000                 -
+  2      241.038     1.466     0.733             0.364
+  4      190.046     1.860     0.465             0.384
+  8      165.787     2.132     0.266             0.393
+ 16      147.548     2.395     0.150             0.379
+----------------------------------------------------------------------------
+
+Measured speedup versus Amdahl prediction
+--------------------------------------------------------------------------------------------------
+  p   T(p) (ms)   Measured S(p)   Amdahl f(phases)   Amdahl f(fitted)   Measured - fitted
+--------------------------------------------------------------------------------------------------
+  1         353.444           1.000              1.000              1.000              +0.000
+  2         241.038           1.466              1.488              1.446              +0.021
+  4         190.046           1.860              1.968              1.860              -0.000
+  8         165.787           2.132              2.347              2.171              -0.039
+ 16         147.548           2.395              2.597              2.369              +0.026
+--------------------------------------------------------------------------------------
+
+f from phase times (p=1): 0.3441  -> limit 1/f = 2.906
+f fitted to measured speedups: 0.3836  -> limit 1/f = 2.607
+Mean Karp-Flatt e(p) for p > 1: 0.3798
+Largest p with efficiency >= 70%: 2
+Largest measured speedup: 2.395 at p = 16
+First p where measured speedup is >5% below the phase-based Amdahl curve: 4
+First p where measured speedup is >5% below the fitted Amdahl curve: None
+Wrote analysis96_strong.png
