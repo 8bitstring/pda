@@ -1,0 +1,6 @@
+﻿device: Intel(R) Iris(R) Xe Graphics, n=16777216, 100 launches per block size
+csv,block_size,grid_size,kernel_ms,bandwidth_GBps,correct
+csv,32,524288,6.9576,28.9,YES
+csv,128,131072,7.0176,28.7,YES
+csv,256,65536,6.9260,29.1,YES
+csv,512,32768,6.6530,30.3,YES
