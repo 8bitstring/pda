@@ -1,0 +1,13 @@
+﻿
+=== Threads: 1 ===
+Cores: 20, Threads: 1, N: 10000000 [sequential] 26.21 ms, sum=499142432.00, min=0.00, max=100.00 [data-parallel] 20.77 ms, speedup=1.26x, sum=499142432.00, min=0.00, max=100.00, correct=True [task-parallel] 12.02 ms, speedup=2.18x, sum=499142432.00, min=0.00, max=100.00, correct=True
+
+=== Threads: 2 ===
+Cores: 20, Threads: 2, N: 10000000 [sequential] 26.19 ms, sum=499142432.00, min=0.00, max=100.00 [data-parallel] 15.95 ms, speedup=1.64x, sum=499254240.00, min=0.00, max=100.00, correct=False [task-parallel] 9.11 ms, speedup=2.88x, sum=499142432.00, min=0.00, max=100.00, correct=True
+
+=== Threads: 4 ===
+Cores: 20, Threads: 4, N: 10000000 [sequential] 25.65 ms, sum=499142432.00, min=0.00, max=100.00 [data-parallel] 12.93 ms, speedup=1.98x, sum=499476704.00, min=0.00, max=100.00, correct=False [task-parallel] 8.15 ms, speedup=3.14x, sum=499142432.00, min=0.00, max=100.00, correct=True
+
+=== Threads: 8 ===
+Cores: 20, Threads: 8, N: 10000000 [sequential] 25.51 ms, sum=499142432.00, min=0.00, max=100.00 [data-parallel] 11.89 ms, speedup=2.15x, sum=499806976.00, min=0.00, max=100.00, correct=False [task-parallel] 7.77 ms, speedup=3.28x, sum=499142432.00, min=0.00, max=100.00, correct=True
+

@@ -1,0 +1,12 @@
+﻿Mandelbrot 1024x1024, max_iter=1000, workers=4, chunk=4
+[sequential] 520.75 ms, checksum=231983088
+[static] 221.84 ms, imbalance=4.42, efficiency=22.6%, checksum=231983088, correct=YES
+  worker0: 256 rows, 50.06 ms
+  worker1: 256 rows, 221.02 ms
+  worker2: 256 rows, 220.99 ms
+  worker3: 256 rows, 50.74 ms
+[dynamic] 139.14 ms, imbalance=1.00, efficiency=99.9%, checksum=231983088, correct=YES
+  worker0: 63 units, 138.87 ms
+  worker1: 65 units, 138.83 ms
+  worker2: 64 units, 138.84 ms
+  worker3: 64 units, 138.78 ms

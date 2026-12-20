@@ -1,0 +1,13 @@
+﻿
+=== Threads: 1 ===
+Prefix scan, N=4194304, threads=1 [sequential] 9.73 ms, last=23068660 [Hillis-Steele] 217.13 ms, last=23068660, correct=True [Blelloch] 51.85 ms, last=23068657, correct=False
+
+=== Threads: 2 ===
+Prefix scan, N=4194304, threads=2 [sequential] 9.47 ms, last=23068660 [Hillis-Steele] 117.48 ms, last=23068660, correct=True [Blelloch] 32.56 ms, last=23068657, correct=False
+
+=== Threads: 4 ===
+Prefix scan, N=4194304, threads=4 [sequential] 9.61 ms, last=23068660 [Hillis-Steele] 78.35 ms, last=23068660, correct=True [Blelloch] 19.96 ms, last=23068657, correct=False
+
+=== Threads: 8 ===
+Prefix scan, N=4194304, threads=8 [sequential] 9.00 ms, last=23068660 [Hillis-Steele] 66.58 ms, last=23068660, correct=True [Blelloch] 19.91 ms, last=23068657, correct=False
+

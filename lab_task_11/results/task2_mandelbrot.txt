@@ -1,0 +1,13 @@
+﻿
+=== Workers: 1 ===
+Mandelbrot 1024x1024, max_iter=1000, workers=1, chunk=4 [sequential] 524.41 ms, checksum=231983088 [static] 525.36 ms, imbalance=1.00, efficiency=100.0%, checksum=231983088, correct=YES   worker0: 1024 rows, 522.98 ms [dynamic] 514.99 ms, imbalance=1.00, efficiency=100.0%, checksum=231983088, correct=YES   worker0: 256 units, 514.66 ms
+
+=== Workers: 2 ===
+Mandelbrot 1024x1024, max_iter=1000, workers=2, chunk=4 [sequential] 521.68 ms, checksum=231983088 [static] 264.81 ms, imbalance=1.00, efficiency=99.5%, checksum=231983088, correct=YES   worker0: 512 rows, 262.60 ms   worker1: 512 rows, 263.80 ms [dynamic] 254.38 ms, imbalance=1.00, efficiency=100.0%, checksum=231983088, correct=YES   worker0: 129 units, 254.01 ms   worker1: 127 units, 254.04 ms
+
+=== Workers: 4 ===
+Mandelbrot 1024x1024, max_iter=1000, workers=4, chunk=4 [sequential] 521.33 ms, checksum=231983088 [static] 221.84 ms, imbalance=4.53, efficiency=22.1%, checksum=231983088, correct=YES   worker0: 256 rows, 48.75 ms   worker1: 256 rows, 219.92 ms   worker2: 256 rows, 220.92 ms   worker3: 256 rows, 49.65 ms [dynamic] 136.46 ms, imbalance=1.00, efficiency=99.9%, checksum=231983088, correct=YES   worker0: 64 units, 136.35 ms   worker1: 65 units, 136.32 ms   worker2: 62 units, 136.39 ms   worker3: 65 units, 136.38 ms
+
+=== Workers: 8 ===
+Mandelbrot 1024x1024, max_iter=1000, workers=8, chunk=4 [sequential] 521.26 ms, checksum=231983088 [static] 140.98 ms, imbalance=18.46, efficiency=5.4%, checksum=231983088, correct=YES   worker0: 128 rows, 7.58 ms   worker1: 128 rows, 44.46 ms   worker2: 128 rows, 93.55 ms   worker3: 128 rows, 139.15 ms   worker4: 128 rows, 139.85 ms   worker5: 128 rows, 95.94 ms   worker6: 128 rows, 44.86 ms   worker7: 128 rows, 9.17 ms [dynamic] 77.49 ms, imbalance=1.00, efficiency=99.8%, checksum=231983088, correct=YES   worker0: 34 units, 77.31 ms   worker1: 36 units, 77.33 ms   worker2: 33 units, 77.27 ms   worker3: 34 units, 77.29 ms   worker4: 26 units, 77.19 ms   worker5: 34 units, 77.35 ms   worker6: 24 units, 77.33 ms   worker7: 35 units, 77.38 ms
+
