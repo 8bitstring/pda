@@ -1,0 +1,13 @@
+﻿=== MaxDegree=1 ===
+Processors: 20 Max degree of parallelism: 1 Iteration 0 on thread 1 Iteration 1 on thread 1 Iteration 2 on thread 1 Iteration 3 on thread 1 Iteration 4 on thread 1 Iteration 5 on thread 1 Iteration 6 on thread 1 Iteration 7 on thread 1 Iteration 8 on thread 1 Iteration 9 on thread 1  Distinct threads used: 1 Elapsed: 1104 ms Predicted: 1000 ms Thread IDs: 1
+
+=== MaxDegree=2 ===
+Processors: 20 Max degree of parallelism: 2 Iteration 0 on thread 1 Iteration 5 on thread 4 Iteration 1 on thread 1 Iteration 6 on thread 4 Iteration 7 on thread 4 Iteration 2 on thread 1 Iteration 8 on thread 4 Iteration 3 on thread 1 Iteration 9 on thread 4 Iteration 4 on thread 1  Distinct threads used: 2 Elapsed: 554 ms Predicted: 500 ms Thread IDs: 1, 4
+
+=== MaxDegree=4 ===
+Processors: 20 Max degree of parallelism: 4 Iteration 0 on thread 1 Iteration 2 on thread 4 Iteration 6 on thread 7 Iteration 4 on thread 6 Iteration 7 on thread 7 Iteration 1 on thread 1 Iteration 3 on thread 4 Iteration 5 on thread 6 Iteration 8 on thread 1 Iteration 9 on thread 1  Distinct threads used: 4 Elapsed: 438 ms Predicted: 250 ms Thread IDs: 1, 4, 6, 7
+
+=== MaxDegree=8 ===
+Processors: 20 Max degree of parallelism: 8 Iteration 1 on thread 8 Iteration 2 on thread 4 Iteration 6 on thread 10 Iteration 0 on thread 1 Iteration 7 on thread 11 Iteration 5 on thread 9 Iteration 4 on thread 7 Iteration 3 on thread 6 Iteration 8 on thread 10 Iteration 9 on thread 7  Distinct threads used: 8 Elapsed: 221 ms Predicted: 125 ms Thread IDs: 1, 4, 6, 7, 8, 9, 10, 11
+
+

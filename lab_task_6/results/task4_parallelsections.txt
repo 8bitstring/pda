@@ -1,0 +1,16 @@
+﻿=== MaxDegree=1 ===
+MaxDegree=1 Wall time: 0.12 s Thread A=1, B=1, C=1 Result A=4999999950000000, B=11249999925000000, C=19999999900000000 Results match: True
+
+=== MaxDegree=2 ===
+MaxDegree=2 Wall time: 0.11 s Thread A=1, B=4, C=1 Result A=4999999950000000, B=11249999925000000, C=19999999900000000 Results match: True
+
+=== MaxDegree=3 ===
+MaxDegree=3 Wall time: 0.07 s Thread A=1, B=4, C=6 Result A=4999999950000000, B=11249999925000000, C=19999999900000000 Results match: True
+
+=== MaxDegree=4 ===
+MaxDegree=4 Wall time: 0.07 s Thread A=1, B=4, C=6 Result A=4999999950000000, B=11249999925000000, C=19999999900000000 Results match: True
+
+=== MaxDegree=8 ===
+MaxDegree=8 Wall time: 0.07 s Thread A=1, B=4, C=6 Result A=4999999950000000, B=11249999925000000, C=19999999900000000 Results match: True
+
+

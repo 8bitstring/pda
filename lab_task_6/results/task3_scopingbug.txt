@@ -1,0 +1,36 @@
+﻿=== Bug Mode (10 runs) ===
+Mode=bug, MaxDegree=4, Wrong=9928
+Mode=bug, MaxDegree=4, Wrong=9751
+Mode=bug, MaxDegree=4, Wrong=9969
+Mode=bug, MaxDegree=4, Wrong=9949
+Mode=bug, MaxDegree=4, Wrong=9935
+Mode=bug, MaxDegree=4, Wrong=9725
+Mode=bug, MaxDegree=4, Wrong=9953
+Mode=bug, MaxDegree=4, Wrong=9862
+Mode=bug, MaxDegree=4, Wrong=9893
+Mode=bug, MaxDegree=4, Wrong=9874
+
+=== ThreadLocal Fix (10 runs) ===
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+Mode=threadlocal, MaxDegree=4, Wrong=0
+
+=== Local Fix (10 runs) ===
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+Mode=local, MaxDegree=4, Wrong=0
+

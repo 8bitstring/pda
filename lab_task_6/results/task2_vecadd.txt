@@ -1,0 +1,13 @@
+﻿MaxDegree=1, Time=98 ms, Correct=True
+MaxDegree=1, Time=98 ms, Correct=True
+MaxDegree=1, Time=97 ms, Correct=True
+MaxDegree=2, Time=75 ms, Correct=True
+MaxDegree=2, Time=74 ms, Correct=True
+MaxDegree=2, Time=75 ms, Correct=True
+MaxDegree=4, Time=76 ms, Correct=True
+MaxDegree=4, Time=64 ms, Correct=True
+MaxDegree=4, Time=61 ms, Correct=True
+MaxDegree=8, Time=64 ms, Correct=True
+MaxDegree=8, Time=61 ms, Correct=True
+MaxDegree=8, Time=63 ms, Correct=True
+
