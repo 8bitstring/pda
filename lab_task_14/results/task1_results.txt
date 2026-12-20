@@ -1,0 +1,9 @@
+﻿Task 1 Results - Naive Matrix Multiplication
+========================================
+Device: Intel(R) Iris(R) Xe Graphics (OpenCL), block 16x16
+
+N,kernel_ms,GFLOPS,correct
+256,0.371,90.5,YES
+512,2.363,113.6,YES
+1024,18.785,114.3,YES
+2048,196.469,87.4,YES

@@ -1,0 +1,9 @@
+﻿Task 2 Results - Tiled Matrix Multiplication
+========================================
+Device: Intel(R) Iris(R) Xe Graphics (OpenCL), tile 16x16
+
+N,naive_ms,tiled_ms,speedup,naive_GFLOPS,tiled_GFLOPS,correct
+256,0.378,0.608,0.62,88.8,55.1,YES
+512,4.428,1.366,3.24,60.6,196.6,YES
+1024,22.137,12.939,1.71,97.0,166.0,YES
+2048,204.321,93.404,2.19,84.1,183.9,YES
