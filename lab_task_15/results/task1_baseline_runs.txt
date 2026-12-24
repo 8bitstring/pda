@@ -1,0 +1,5 @@
+﻿Run 1: [hotspot] n=1024 mode=base time=8053.1 ms checksum=263145520.346
+Run 2: [hotspot] n=1024 mode=base time=5655.7 ms checksum=263145520.346
+Run 3: [hotspot] n=1024 mode=base time=6151.7 ms checksum=263145520.346
+Run 4: [hotspot] n=1024 mode=base time=5567.3 ms checksum=263145520.346
+Run 5: [hotspot] n=1024 mode=base time=5044.1 ms checksum=263145520.346
